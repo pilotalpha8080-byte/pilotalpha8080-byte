@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2000&pause=1500&color=FF6EC7&center=true&vCenter=true&width=420&height=70&lines=PLAYER+1%3A+SHAN;PRESS+START" alt="Player 1: Shan. Press start" />
@@ -53,11 +55,14 @@
   <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/hqdefault.jpg" width="100%" alt="Watch my video on YouTube" />
 </a>
 
-**▶ Tap the picture to play**
-
 </div>
 
-https://github.com/user-attachments/assets/4a7a649a-3cc9-4ccf-8297-f508e1c9ade7
+https://github.com/user-attachments/assets/586af4d4-60a4-4c9e-9402-5f6dc368d16d
+
+
+
+
+
 
 <div align="center">
 
