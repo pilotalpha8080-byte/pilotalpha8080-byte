@@ -57,8 +57,7 @@
 
 </div>
 
-<!-- LOCAL VIDEO: edit this file on github.com, then drag your MP4 onto the empty line below this comment -->
-
+https://github.com/user-attachments/assets/4a7a649a-3cc9-4ccf-8297-f508e1c9ade7
 
 <div align="center">
 
