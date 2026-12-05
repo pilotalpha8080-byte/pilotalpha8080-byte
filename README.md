@@ -47,6 +47,21 @@
 <img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 
+## 🎬 CUTSCENE
+
+<a href="https://www.youtube.com/watch?v=YOUR_VIDEO_ID">
+  <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/hqdefault.jpg" width="100%" alt="Watch my video on YouTube" />
+</a>
+
+**▶ Tap the picture to play**
+
+</div>
+
+<!-- LOCAL VIDEO: edit this file on github.com, then drag your MP4 onto the empty line below this comment -->
+
+
+<div align="center">
+
 ## 🏆 SCOREBOARD
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=synthwave&hide_border=true" alt="GitHub stats" />
