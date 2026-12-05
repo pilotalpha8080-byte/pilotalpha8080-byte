@@ -1,92 +1,64 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Hi,%20I'm%20Shan&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Python%20%7C%20Local%20LLMs%20%7C%20RAG%20%7C%20Bots&descAlignY=58&descSize=18" width="100%" alt="Hi, I'm Shan" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2000&pause=1500&color=FF6EC7&center=true&vCenter=true&width=420&height=70&lines=PLAYER+1%3A+SHAN;PRESS+START" alt="Player 1: Shan. Press start" />
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="70" alt="Waving hand" />
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="70" alt="Robot" />
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="70" alt="Rocket" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=700&color=36BCF7&center=true&vCenter=true&width=420&height=60&lines=Python+Developer;Building+with+Local+LLMs;RAG+%7C+Bots+%7C+Web+Apps;Always+shipping+something+new" alt="Typing animation" />
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+views&color=36BCF7&style=for-the-badge" alt="Profile views" />
-<a href="https://github.com/YOUR_USERNAME?tab=followers"><img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=36BCF7" alt="Followers" /></a>
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.gif" width="60" alt="Pixel alien" />
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.gif" width="60" alt="Robot" />
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="60" alt="Sparkles" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=70&section=header" width="100%" alt="" />
+```text
+        ▄▄████████▄▄
+      ▄██████████████▄
+     ████▀▀▀▀▀▀▀▀▀▀████
+     ███   ██    ██   ███
+     ███   ▀▀    ▀▀   ███
+     ████    ▀▀▀▀    ████
+      ▀██████████████▀
+         ██      ██
+        ▀▀▀      ▀▀▀
 
-<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" width="32" alt="" /> About Me</h2>
-
-```python
-class Shan:
-    language  = "Python"
-    interests = ["Local LLMs", "RAG", "Telegram bots", "Web apps"]
-    building  = ["Question Paper Generator", "Telegram AI Bot", "Campus Explorer"]
-
-    def motto(self):
-        return "Build it, break it, make it better."
+  NAME  : Shan
+  CLASS : Python Developer
+  MAGIC : Local LLMs + RAG
 ```
 
-<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="32" alt="" /> What I'm Building</h2>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=800&color=F75C7E&center=true&vCenter=true&width=420&lines=RAG+Question+Paper+Generator;Telegram+AI+Bot;GMU+Campus+Explorer;Self-hosted+LLM+Endpoint" alt="Project names" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=420&lines=LOADING+SKILLS...;BUILDING+BOTS...;TRAINING+IDEAS...;SAVING+PROGRESS..." alt="Loading messages" />
 
-</div>
+## ⚔️ QUEST LOG
 
-| Project | What it does |
-|---|---|
-| 📝 **RAG Question Paper Generator** | Creates JEE, NEET and KCET style papers from textbooks and previous year questions, using local AI models |
-| 🤖 **Telegram AI Bot** | Aiogram 3 bot with configurable API providers and rich messages |
-| 🗺️ **GMU Campus Explorer** | Interactive 2D campus navigation and room discovery for GM University |
-| ⚡ **Self-hosted LLM Endpoint** | Ollama models served through a FastAPI proxy with API key access |
+| Quest | Mission |
+|:---:|---|
+| 📜 **Paper Forge** | RAG question paper generator for JEE, NEET and KCET |
+| 🤖 **Bot Familiar** | Telegram AI bot with configurable API providers |
+| 🗺️ **World Map** | GMU Campus Explorer, a 2D campus navigator |
+| 🔮 **Mana Server** | Self-hosted Ollama endpoint with a FastAPI proxy |
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=70&section=header" width="100%" alt="" />
+## 🎒 INVENTORY
 
-<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="32" alt="" /> Tech Stack</h2>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/AIOGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Aiogram" />
+<img src="https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 
-<div align="center">
+## 🏆 SCOREBOARD
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,linux,bash,git,github&perline=7" alt="Python, FastAPI, PostgreSQL, Linux, Bash, Git, GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=synthwave&hide_border=true" alt="GitHub stats" />
 
-<br/><br/>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=synthwave&hide_border=true" alt="GitHub streak" />
 
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/Aiogram_3-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Aiogram 3" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
-
-</div>
-
-<h2 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="32" alt="" /> GitHub Stats</h2>
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=synthwave-84&hide_border=true&area=true" width="100%" alt="Contribution graph" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f525/512.gif" width="50" alt="Fire" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2500&pause=1500&color=FF6EC7&center=true&vCenter=true&width=420&lines=THANKS+FOR+PLAYING!;CONTINUE%3F+9...+8...+7..." alt="Thanks for playing" />
 
 </div>
-
-<div align="center">
-
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f31f/512.gif" width="60" alt="Glowing star" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=420&lines=Thanks+for+visiting!;Star+a+repo+if+you+like+it" alt="Thanks for visiting" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&animation=twinkling" width="100%" alt="" />
